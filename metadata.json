@@ -1,5 +1,5 @@
 {
-  "name": "My Idol Luxury Tree",
+  "name": "Christmas Tree",
   "description": "A 3D interactive Christmas tree visualization controlled by hand gestures using MediaPipe and Three.js.",
   "requestFramePermissions": [
     "camera"
